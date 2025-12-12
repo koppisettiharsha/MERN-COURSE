@@ -1,0 +1,30 @@
+.box{
+    border: 2px solid black;
+
+    background-color: yellow;
+}
+.box:nth-child(3){
+    background-color: brown;
+}
+
+#box3{
+    background-color: yellow;
+    position: relative;
+    /* position: absolute; */
+    /* position:fixed; */
+    /* position: sticky; */
+    top: 0px;
+    left: 0px;
+    /* z-index: -1; */
+    cursor:pointer;
+
+}
+
+.wrapper{
+    /* z-index: 1; */
+    /* position: relative; */
+    height:200px;
+    border: 2px solid red;
+    /* position: fixed; */
+    
+}

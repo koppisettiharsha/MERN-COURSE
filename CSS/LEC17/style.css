@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    overflow-y: scroll;
+    border: 5px solid red;
+    width: 80vw;
+     height: 80vh;
+     margin: auto;
+    
+    display: flex;
+    /* float: right; */
+    /* flex-direction: column-reverse; */
+    /* cross-axis */
+    align-items: center;
+    gap: 50px;
+   
+    /* main-axis */
+    justify-content: space-between;
+
+     flex-wrap: wrap;
+     align-content: center;
+    
+}
+
+
+
+.box{
+    
+    background-color: violet;
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+}
+
+/* .Box-3{
+    align-self: flex-end;
+} */
